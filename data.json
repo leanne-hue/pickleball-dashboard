@@ -19398,7 +19398,7 @@
   {
     "date": "2026-12-23",
     "scraped_at": "2026-12-23 11:27 ET",
-    "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (no listings), Blue Zone (login expired). Prime Time and Rally added ~12:00pm ET after re-login.",
+    "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (all courts blocked for maintenance), Blue Zone (login expired). Prime Time and Rally added ~12:00pm ET after re-login.",
     "clubs": {
       "pickleplex_barrie": {
         "util": 91.8,
@@ -19518,7 +19518,7 @@
         "util": null,
         "booked": null,
         "total": null,
-        "note": "CatchCorner shows \"No Availability\" for the whole week (Dec 20–26), same as Dec 21–22. Likely online booking paused/delisted rather than 100% booked — not scored."
+        "note": "All courts blocked: CourtReserve (org 8596) shows \"Maintenance\" 8am–11pm on all 18 courts (12 numbered + 6 OC) every day through Dec 30, the last day shown. CatchCorner also shows no availability this week. Not scored: blocked for maintenance, not booked."
       },
       "picklrs_hub": {
         "util": 69.8,
