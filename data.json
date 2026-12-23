@@ -19394,5 +19394,192 @@
         "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (166 closed). The page legend labels those white slots \"Open\" (bookable); counting them as open, util would be 38.8% (114/294)."
       }
     }
+  },
+  {
+    "date": "2026-12-23",
+    "scraped_at": "2026-12-23 11:27 ET",
+    "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (no listings), Blue Zone, Prime Time, Rally (login expired).",
+    "clubs": {
+      "pickleplex_barrie": {
+        "util": 91.8,
+        "booked": 90,
+        "total": 98,
+        "note": "7 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_windsor": {
+        "util": 85.7,
+        "booked": 72,
+        "total": 84,
+        "note": "6 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_pickering": {
+        "util": 86.7,
+        "booked": 85,
+        "total": 98,
+        "note": "7 courts × 14 hrs (8am–10pm); new CourtReserve grid. 1 zero-registrant event excluded."
+      },
+      "pickleplex_belleville": {
+        "util": 50.9,
+        "booked": 57,
+        "total": 112,
+        "note": "8 courts × 14 hrs (8am–10pm); new CourtReserve grid. 5 zero-registrant event blocks excluded (counting them util would be 59.8%)."
+      },
+      "pickleplex_vaughan": {
+        "util": 73.2,
+        "booked": 82,
+        "total": 112,
+        "note": "8 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_promenade": {
+        "util": 76.2,
+        "booked": 64,
+        "total": 84,
+        "note": "6 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_downsview": {
+        "util": 64.3,
+        "booked": 117,
+        "total": 182,
+        "note": "13 courts × 14 hrs (8am–10pm); new CourtReserve grid. Includes 8–9am maintenance block on all 13 courts."
+      },
+      "pickleplex_oshawa": {
+        "util": 82.1,
+        "booked": 115,
+        "total": 140,
+        "note": "10 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_cambridge": {
+        "util": 47.6,
+        "booked": 80,
+        "total": 168,
+        "note": "12 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_red_deer": {
+        "util": 75.4,
+        "booked": 95,
+        "total": 126,
+        "note": "9 courts × 14 hrs (8am–10pm); new CourtReserve grid. Includes 8–9am \"Special Operating Hours\" block on all 9 courts."
+      },
+      "pickleplex_aurora": {
+        "util": 87.5,
+        "booked": 98,
+        "total": 112,
+        "note": "8 courts × 14 hrs (8am–10pm); new CourtReserve grid; grid starts 9am today, 8am hour counted as open."
+      },
+      "pickleplex_york_mills": {
+        "util": 42.9,
+        "booked": 18,
+        "total": 42,
+        "note": "3 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "pickleplex_brantford": {
+        "util": 48.8,
+        "booked": 41,
+        "total": 84,
+        "note": "7 courts × 12 hrs (9am–9pm scheduler window). Admin scheduler session is on the York Mills org, so used public index/17392 (Compact court excluded). 2 zero-registrant event blocks excluded."
+      },
+      "pickleplex_burloak": {
+        "util": 79.5,
+        "booked": 89,
+        "total": 112,
+        "note": "8 courts × 14 hrs (8am–10pm); new CourtReserve grid"
+      },
+      "fairgrounds_red_deer": {
+        "util": 39.9,
+        "booked": 67,
+        "total": 168,
+        "note": "Podplay: 14 courts × 12 slots (10am–9pm local starts; 10am shown only as 10:30–11am \"No courts available\", counted 0 open). 101 open court-slots. 9am local slot not shown."
+      },
+      "fairgrounds_cloverdale": {
+        "util": 74.4,
+        "booked": 90,
+        "total": 121,
+        "note": "Podplay: 11 courts × 11 slots (11am–9pm starts; 11am slot partly past). 31 open court-slots; \"No courts available\" 11:30am–4pm counted as 0 open. Earlier slots already past. Run was ~11:20am ET, so the morning is not included."
+      },
+      "fairgrounds_whitby": {
+        "util": 100,
+        "booked": 44,
+        "total": 44,
+        "note": "LOW CONFIDENCE. Podplay shows \"No courts available\" 11:30am–10pm; court count assumed 4 (max open seen on prior runs) × 11 slots. Late run, earlier slots already past."
+      },
+      "picklr_toronto_west": {
+        "util": 91,
+        "booked": 131,
+        "total": 144,
+        "note": "CatchCorner: 9 courts × 16 hrs (7am–11pm). 16 cards today, 13 available court-hrs (overlaps merged). First availability 3pm; all earlier hours counted booked. Run was ~11:20am ET, so past hours are counted booked (overstated)."
+      },
+      "vaughan_sportsplex": {
+        "util": 98.2,
+        "booked": 162,
+        "total": 165,
+        "note": "CatchCorner: 11 courts × 15 hrs (7am–10pm). 3 cards today, 3 available court-hrs. First availability 2pm; all earlier hours counted booked. Run was ~11:20am ET, so past hours are counted booked (overstated)."
+      },
+      "hisports_durham": {
+        "util": null,
+        "booked": null,
+        "total": null,
+        "note": "CatchCorner shows \"No Availability\" for the whole week (Dec 20–26), same as Dec 21–22. Likely online booking paused/delisted rather than 100% booked — not scored."
+      },
+      "picklrs_hub": {
+        "util": 69.8,
+        "booked": 88,
+        "total": 126,
+        "note": "CourtReserve new grid: 9 courts × 14 hrs (9am–11pm). 12 program blocks with 0 registered still counted as booked court time; excluding them util would be 52.4%."
+      },
+      "picklex": {
+        "util": 79.1,
+        "booked": 72,
+        "total": 91,
+        "note": "CourtReserve new grid: 7 courts × 13 hrs (8am–9pm); operating hours are an assumption."
+      },
+      "blue_zone": {
+        "util": null,
+        "booked": null,
+        "total": null,
+        "note": "Session expired — login required (PlayByPoint sign-in modal shown)."
+      },
+      "smash_pb_london": {
+        "util": 81.9,
+        "booked": 118,
+        "total": 144,
+        "note": "LOW CONFIDENCE. No court grid; time picker lists free courts per block: 3–5pm C5–C8; 5–7pm C8; 7–9pm C3,C7,C8; 9–10pm and 10–11pm C2,C3,C5,C6,C7 = 26 available court-hrs. No blocks before 3pm offered (counted booked). 9 courts × 16 hrs (7am–11pm). Run was ~11:20am ET, so past hours are counted booked (overstated)."
+      },
+      "four_fathers_pickleball": {
+        "util": 59,
+        "booked": 62,
+        "total": 105,
+        "note": "Logged-in session pages redirect to Portal (login expired); used public grid index/10849: 7 courts × 15 hrs (7am–10pm)."
+      },
+      "real_pickleball": {
+        "util": 83.9,
+        "booked": 94,
+        "total": 112,
+        "note": "CourtReserve new grid: 8 courts × 14 hrs (8am–10pm). Includes \"Holiday\" closure block 7–9am on all 8 courts and maintenance blocks."
+      },
+      "corte_kitchener": {
+        "util": 75,
+        "booked": 18,
+        "total": 24,
+        "note": "CatchCorner: 4 courts × 6 hrs (4pm–10pm). 4 cards today, 6 available court-hrs."
+      },
+      "prime_time": {
+        "util": null,
+        "booked": null,
+        "total": null,
+        "note": "Session expired — login required (redirected to /Online/Account/Login)."
+      },
+      "rally_mississauga": {
+        "util": null,
+        "booked": null,
+        "total": null,
+        "note": "Session expired — login required (ClubAutomation login form shown)."
+      },
+      "backyard_club": {
+        "util": 75.5,
+        "booked": 114,
+        "total": 151,
+        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (143 closed). The page legend labels those white slots \"Open\" (bookable); counting them as open, util would be 38.8% (114/294). 37 empty past court-hours stay in the total."
+      }
+    }
   }
 ]
