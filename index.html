@@ -227,7 +227,7 @@ const REGIONS = [
 const TODAY_DATA = {
   "date": "2026-12-23",
   "scraped_at": "2026-12-23 11:27 ET",
-  "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (no listings), Blue Zone, Prime Time, Rally (login expired).",
+  "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (no listings), Blue Zone, Rally (login expired). Prime Time added ~12:00pm ET after re-login.",
   "clubs": {
     "pickleplex_barrie": {
       "util": 91.8,
@@ -392,10 +392,10 @@ const TODAY_DATA = {
       "note": "CatchCorner: 4 courts × 6 hrs (4pm–10pm). 4 cards today, 6 available court-hrs."
     },
     "prime_time": {
-      "util": null,
-      "booked": null,
-      "total": null,
-      "note": "Session expired — login required (redirected to /Online/Account/Login)."
+      "util": 59.8,
+      "booked": 67,
+      "total": 112,
+      "note": "CourtReserve new grid, read ~12:00pm ET after re-login: 8 courts × 14 hrs (7am–9pm); past bookings still visible. Grid starts 9am today, so 7–9am counted as open; on 9am–9pm only, util would be 69.8% (67/96). 1 zero-registrant event (2 court-hrs) excluded."
     },
     "rally_mississauga": {
       "util": null,
