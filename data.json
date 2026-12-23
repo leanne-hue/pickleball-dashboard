@@ -19398,7 +19398,7 @@
   {
     "date": "2026-12-23",
     "scraped_at": "2026-12-23 11:27 ET",
-    "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (all courts blocked for maintenance), Blue Zone (login expired). Prime Time and Rally added ~12:00pm ET after re-login.",
+    "note": "LATE RUN: started 11:14am ET (target ~9am), so availability-based sources (CatchCorner, Podplay, Smash) lose or count as booked the past morning hours. CourtReserve clubs read from block positions in the new grid, where past blocks remain visible. Nulls: Hisports Durham (all courts blocked for maintenance). Prime Time, Rally and Blue Zone added ~12:00–12:15pm ET after re-login.",
     "clubs": {
       "pickleplex_barrie": {
         "util": 91.8,
@@ -19533,10 +19533,10 @@
         "note": "CourtReserve new grid: 7 courts × 13 hrs (8am–9pm); operating hours are an assumption."
       },
       "blue_zone": {
-        "util": null,
-        "booked": null,
-        "total": null,
-        "note": "Session expired — login required (PlayByPoint sign-in modal shown)."
+        "util": 47.7,
+        "booked": 61,
+        "total": 128,
+        "note": "Read ~12:12pm ET from the logged-in full-day calendar (morning bookings included): 8 pickleball courts (1–7 + Franklin) × 16 hrs (7am–11pm). Padel courts and offices excluded. Earlier entries assumed 10 courts (160 hrs), so not directly comparable; on that basis today would be 38.1%."
       },
       "smash_pb_london": {
         "util": 81.9,
