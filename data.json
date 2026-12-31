@@ -20333,7 +20333,7 @@
   {
     "date": "2026-12-31",
     "scraped_at": "2026-12-31 10:52 ET",
-    "note": "New Year's Eve: many clubs closed early, and closure blocks count as booked, so util is inflated. Late run (~10:45am ET instead of 9am): CatchCorner clubs are overstated (past hours count as booked) and Podplay clubs are missing earlier hours. CourtReserve grids are not affected by the late start. Not scored: Blue Zone (login expired), Smash London (date not bookable), HiSports Durham (closed for maintenance). Rally Mississauga (12pm–2pm starts only) and Backyard Club (new method) were added in a re-run at ~11:30am ET.",
+    "note": "New Year's Eve: many clubs closed early, and closure blocks count as booked, so util is inflated. Late run (~10:45am ET instead of 9am): CatchCorner clubs are overstated (past hours count as booked) and Podplay clubs are missing earlier hours. CourtReserve grids are not affected by the late start. Not scored: Smash London (date not bookable), HiSports Durham (closed for maintenance). Rally Mississauga (12pm–2pm starts only) and Backyard Club (new method) were added in a re-run at ~11:30am ET; Blue Zone at ~11:48am ET.",
     "clubs": {
       "pickleplex_barrie": {
         "util": 92.9,
@@ -20468,10 +20468,10 @@
         "note": "7 courts × 13 hrs (8am–9pm); operating hours are an assumption; whole club blocked as \"Holiday\" from 6:30pm (counted as booked)"
       },
       "blue_zone": {
-        "util": null,
-        "booked": null,
-        "total": null,
-        "note": "Session expired — login required (PlayByPoint, Claude built-in browser)"
+        "util": 82.4,
+        "booked": 105.5,
+        "total": 128,
+        "note": "8 pickleball courts (1–7 + Franklin) × 16 hrs (7am–11pm); padel and offices excluded. All 8 courts are marked \"blocked\" 5–11pm for New Year's Eve (48 court-hrs, counted as booked); 7am–5pm only: 71.9% (57.5/80). Added in a re-run at ~11:48am ET; past bookings stay visible. Entries before 2026-12-23 assumed 10 courts (160 hrs)"
       },
       "smash_pb_london": {
         "util": null,
