@@ -20333,7 +20333,7 @@
   {
     "date": "2026-12-31",
     "scraped_at": "2026-12-31 10:52 ET",
-    "note": "New Year's Eve: many clubs closed early, and closure blocks count as booked, so util is inflated. Late run (~10:45am ET instead of 9am): CatchCorner clubs are overstated (past hours count as booked) and Podplay clubs are missing earlier hours. CourtReserve grids are not affected by the late start. Not scored: Blue Zone and Rally Mississauga (login expired), Smash London (date not bookable), Backyard Club (page redesigned), HiSports Durham (closed for maintenance).",
+    "note": "New Year's Eve: many clubs closed early, and closure blocks count as booked, so util is inflated. Late run (~10:45am ET instead of 9am): CatchCorner clubs are overstated (past hours count as booked) and Podplay clubs are missing earlier hours. CourtReserve grids are not affected by the late start. Not scored: Blue Zone (login expired), Smash London (date not bookable), HiSports Durham (closed for maintenance). Rally Mississauga (12pm–2pm starts only) and Backyard Club (new method) were added in a re-run at ~11:30am ET.",
     "clubs": {
       "pickleplex_barrie": {
         "util": 92.9,
@@ -20504,16 +20504,16 @@
         "note": "8 courts × 14 hrs (7am–9pm); grid starts at 9am, so 7–9am counts as open; whole club blocked as \"Holiday\" from 5pm (counted as booked)"
       },
       "rally_mississauga": {
-        "util": null,
-        "booked": null,
-        "total": null,
-        "note": "Session expired — login required"
+        "util": 90.7,
+        "booked": 68,
+        "total": 75,
+        "note": "LATE RE-RUN (~11:30am ET), LOW CONFIDENCE, truncated: ClubAutomation shows free slots only from 12pm to 2pm, so just 15 courts × 5 half-hour start slots (12pm–2pm starts) are scored; 7 free. Nothing free at other times (past, booked or closed for New Year's Eve)"
       },
       "backyard_club": {
-        "util": null,
-        "booked": null,
-        "total": null,
-        "note": "Grid did not render — booking page was redesigned; it now lists times only, with no court grid"
+        "util": 52.4,
+        "booked": 154,
+        "total": 294,
+        "note": "NEW METHOD from 2026-12-31 (booking page redesigned): 21 courts (C1-C21) x 14 hrs (8am-10pm), read from the public schedule data behind the page; open courts count as open. Not comparable with earlier util, which left out open slots; compare with the \"booked/294\" figure in earlier notes (44.2% on Dec 30). All 21 courts are blocked from 9pm (counted as booked). Added in a re-run at ~11:30am ET; past bookings stay visible"
       }
     }
   }
