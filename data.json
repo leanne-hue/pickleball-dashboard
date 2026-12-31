@@ -9103,10 +9103,10 @@
         "note": "15 courts; ClubAutomation live-availability (30-min granularity), window 14:00-22:00 — TRUNCATED (re-scraped 1:50pm ET, not the 9am run): reflects afternoon/evening only, morning hours not captured, does not represent full-day utilization"
       },
       "backyard_club": {
-        "util": 30.4,
+        "util": 12.9,
         "booked": 38,
-        "total": 125,
-        "note": "21 courts (C1-C21) × 14 hrs (8am-10pm); grid scrape; 169 closed slots excluded from denominator; booked = Hourly+Program+Open Play blocks"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 30.4%, 38/125). Original note: 21 courts (C1-C21) × 14 hrs (8am-10pm); grid scrape; 169 closed slots excluded from denominator; booked = Hourly+Program+Open Play blocks"
       }
     }
   },
@@ -9290,10 +9290,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 53.7,
+        "util": 29.6,
         "booked": 87,
-        "total": 162,
-        "note": "21 courts (C1-C21) × 14 hrs (8am-10pm); 132 closed slots excluded from denominator"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 53.7%, 87/162). Original note: 21 courts (C1-C21) × 14 hrs (8am-10pm); 132 closed slots excluded from denominator"
       }
     }
   },
@@ -9477,10 +9477,10 @@
         "note": "15 courts; ClubAutomation live-availability (30-min granularity), window 12:30pm-10pm — TRUNCATED: retried mid-afternoon not at 9am, morning hours not captured, understates full-day utilization"
       },
       "backyard_club": {
-        "util": 40.4,
+        "util": 12.2,
         "booked": 36,
-        "total": 89,
-        "note": "21 courts (C1-C21) × 14 hrs (8am-10pm); grid scrape, 205 closed slots excluded from denominator; booked = Booked+Program+Open Play blocks"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 40.4%, 36/89). Original note: 21 courts (C1-C21) × 14 hrs (8am-10pm); grid scrape, 205 closed slots excluded from denominator; booked = Booked+Program+Open Play blocks"
       }
     }
   },
@@ -9664,10 +9664,10 @@
         "note": "15 courts; ClubAutomation live-availability (30-min granularity), window 12:30pm-10pm — TRUNCATED (run at ~11:40am ET, earlier slots not returned), not a full-day reading"
       },
       "backyard_club": {
-        "util": 73,
+        "util": 55.1,
         "booked": 162,
-        "total": 222,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid scrape via Book Hourly view, closed/unavailable slots excluded from denominator (72 closed slots); booked = Booked+Program+Open Play blocks. Scraped ~1pm ET; hours already elapsed count as booked."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 73%, 162/222). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid scrape via Book Hourly view, closed/unavailable slots excluded from denominator (72 closed slots); booked = Booked+Program+Open Play blocks. Scraped ~1pm ET; hours already elapsed count as booked."
       }
     }
   },
@@ -9851,10 +9851,10 @@
         "note": "15 courts; ClubAutomation live-availability (30-min granularity), window 1:30pm-10pm — TRUNCATED (run mid-day, past slots dropped), understates full-day utilization"
       },
       "backyard_club": {
-        "util": 41.1,
+        "util": 24.5,
         "booked": 72,
-        "total": 175,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid scrape (via Book Hourly view), closed/unavailable slots excluded from denominator (119 closed slots; may include elapsed hours since scraped ~1:30pm); booked = Booked+Program+Open Play blocks"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 41.1%, 72/175). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid scrape (via Book Hourly view), closed/unavailable slots excluded from denominator (119 closed slots; may include elapsed hours since scraped ~1:30pm); booked = Booked+Program+Open Play blocks"
       }
     }
   },
@@ -10786,10 +10786,10 @@
         "note": "15 courts; ClubAutomation live-availability (30-min granularity), window 1pm-10pm — TRUNCATED: run at ~12:40pm ET so earlier hours dropped; understates/unrepresentative of full day"
       },
       "backyard_club": {
-        "util": 25.5,
+        "util": 13.6,
         "booked": 40,
-        "total": 157,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid scrape via Book Hourly view, closed/unavailable slots excluded from denominator (137 closed slots, incl. past hours at midday run); booked = Booked+Program+Open Play blocks"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 25.5%, 40/157). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid scrape via Book Hourly view, closed/unavailable slots excluded from denominator (137 closed slots, incl. past hours at midday run); booked = Booked+Program+Open Play blocks"
       }
     }
   },
@@ -10973,10 +10973,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 76.6,
+        "util": 37.8,
         "booked": 111,
-        "total": 145,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (149 closed); booked = rowspan×colspan (multi-court blocks counted per court; rowspan-only would give 45/145=31.0%)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 76.6%, 111/145). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (149 closed); booked = rowspan×colspan (multi-court blocks counted per court; rowspan-only would give 45/145=31.0%)"
       }
     }
   },
@@ -11160,10 +11160,10 @@
         "note": "15 courts × 16 half-hour slots (2:30pm–10pm window); earliest availability 14:30 so run was late/truncated — past hours counted booked, overstated."
       },
       "backyard_club": {
-        "util": 40,
+        "util": 19,
         "booked": 56,
-        "total": 140,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (154 closed). Late run."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 40%, 56/140). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (154 closed). Late run."
       }
     }
   },
@@ -11347,10 +11347,10 @@
         "note": "15 courts × 18 slots (30-min, 1:30pm–10:30pm); earliest availability 1:30pm so run was late — past hours counted booked, util overstated (rescraped ~10:45am ET)"
       },
       "backyard_club": {
-        "util": 31.6,
+        "util": 14.3,
         "booked": 42,
-        "total": 133,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (161 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 31.6%, 42/133). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (161 closed)"
       }
     }
   },
@@ -11534,10 +11534,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 57.5,
+        "util": 23.5,
         "booked": 69,
-        "total": 120,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (174 closed); multi-court blocks counted as rows×courts"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 57.5%, 69/120). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (174 closed); multi-court blocks counted as rows×courts"
       }
     }
   },
@@ -11721,10 +11721,10 @@
         "note": "15 courts × 20 slots (12:30–22:00, 30-min); earliest free slot 12:30 so run was late (~12:05pm ET) — past hours not counted, util understated/unreliable."
       },
       "backyard_club": {
-        "util": 60.3,
+        "util": 32,
         "booked": 94,
-        "total": 156,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (138 closed); multi-court blocks counted as rows×courts"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 60.3%, 94/156). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (138 closed); multi-court blocks counted as rows×courts"
       }
     }
   },
@@ -11908,10 +11908,10 @@
         "note": "15 courts × 17 half-hour slots (2:00pm–10:00pm start window); earliest availability 2pm, so run was truncated/late — booked likely understated vs full day. Re-run after login."
       },
       "backyard_club": {
-        "util": 45,
+        "util": 19.7,
         "booked": 58,
-        "total": 129,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (165 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 45%, 58/129). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (165 closed)"
       }
     }
   },
@@ -12282,10 +12282,10 @@
         "note": "15 courts × 17 half-hour slots (2pm–10pm); earliest availability 14:00 so earlier hours not counted — run late/truncated"
       },
       "backyard_club": {
-        "util": 24.7,
+        "util": 13.3,
         "booked": 39,
-        "total": 158,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (136 closed); late run"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 24.7%, 39/158). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (136 closed); late run"
       }
     }
   },
@@ -12469,10 +12469,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 38.4,
+        "util": 16.3,
         "booked": 48,
-        "total": 125,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (169 closed) (run at ~10:40am ET, not 9am)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 38.4%, 48/125). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (169 closed) (run at ~10:40am ET, not 9am)"
       }
     }
   },
@@ -12656,10 +12656,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 30.3,
+        "util": 19,
         "booked": 56,
-        "total": 185,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (109 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 30.3%, 56/185). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (109 closed)"
       }
     }
   },
@@ -13217,10 +13217,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 41.7,
+        "util": 18,
         "booked": 53,
-        "total": 127,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (167 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 41.7%, 53/127). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (167 closed)"
       }
     }
   },
@@ -13404,10 +13404,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 60.7,
+        "util": 25.2,
         "booked": 74,
-        "total": 122,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (172 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 60.7%, 74/122). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (172 closed)"
       }
     }
   },
@@ -13965,10 +13965,10 @@
         "note": "15 courts × 24 half-hour slots (10:30am–10pm); earliest available slot 10:30am — late rerun (~10:30am ET), so past hours are excluded and util is likely overstated slightly. Free slots only."
       },
       "backyard_club": {
-        "util": 62.6,
+        "util": 22.8,
         "booked": 67,
-        "total": 107,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (187 closed)."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 62.6%, 67/107). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (187 closed)."
       }
     }
   },
@@ -14152,10 +14152,10 @@
         "note": "15 courts × 24 half-hour start slots (10:30am–10pm window, free slots only from ClubAutomation GraphQL); re-run ~10:55am ET so earlier past hours are missing — util overstated."
       },
       "backyard_club": {
-        "util": 29.3,
+        "util": 27.6,
         "booked": 81,
-        "total": 276,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/past slots excluded (18 closed); open cells are bg-white."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 29.3%, 81/276). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/past slots excluded (18 closed); open cells are bg-white."
       }
     }
   },
@@ -14339,10 +14339,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 48,
+        "util": 24.8,
         "booked": 73,
-        "total": 152,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (142 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 48%, 73/152). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (142 closed)"
       }
     }
   },
@@ -14526,10 +14526,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 43.9,
+        "util": 23.1,
         "booked": 68,
-        "total": 155,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (139 closed); parsed grid-area row spans"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 43.9%, 68/155). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (139 closed); parsed grid-area row spans"
       }
     }
   },
@@ -14713,10 +14713,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 39.1,
+        "util": 18.4,
         "booked": 54,
-        "total": 138,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (156 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 39.1%, 54/138). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (156 closed)"
       }
     }
   },
@@ -14900,10 +14900,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 65.2,
+        "util": 35.7,
         "booked": 105,
-        "total": 161,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (133 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 65.2%, 105/161). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (133 closed)"
       }
     }
   },
@@ -15087,10 +15087,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 57.8,
+        "util": 21.4,
         "booked": 63,
-        "total": 109,
-        "note": "Run started late (~10:06am ET, scheduled 9am); 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (185 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 57.8%, 63/109). Original note: Run started late (~10:06am ET, scheduled 9am); 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (185 closed)"
       }
     }
   },
@@ -15274,10 +15274,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 70.5,
+        "util": 25.2,
         "booked": 74,
-        "total": 105,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (189 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 70.5%, 74/105). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (189 closed)"
       }
     }
   },
@@ -15461,10 +15461,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 72.3,
+        "util": 23.1,
         "booked": 68,
-        "total": 94,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (200 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 72.3%, 68/94). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (200 closed)"
       }
     }
   },
@@ -15648,10 +15648,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 47.4,
+        "util": 27.9,
         "booked": 82,
-        "total": 173,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (121 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 47.4%, 82/173). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (121 closed)"
       }
     }
   },
@@ -15835,10 +15835,10 @@
         "note": "Session expired — login required (ClubAutomation shows login form)"
       },
       "backyard_club": {
-        "util": 87,
+        "util": 20.4,
         "booked": 60,
-        "total": 69,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (225 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 87%, 60/69). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (225 closed)"
       }
     }
   },
@@ -16022,10 +16022,10 @@
         "note": "Re-scraped 9:49am ET after Leanne re-logged in. 15 courts × 25 half-hour start slots (10:00–22:00); 163 free 60-min start slots. Window truncated: slots before 10:00 had already dropped off (run after 9:30), so util is overstated"
       },
       "backyard_club": {
-        "util": 53.5,
+        "util": 18,
         "booked": 53,
-        "total": 99,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (195 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 53.5%, 53/99). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (195 closed)"
       }
     }
   },
@@ -16209,10 +16209,10 @@
         "note": "15 courts × 20 half-hour start slots (12:30pm–10pm); 119 free 60-min start slots via ClubAutomation GraphQL. Re-scraped 12:09pm ET after re-login — window truncated (morning dropped), so util covers afternoon/evening only."
       },
       "backyard_club": {
-        "util": 73.1,
+        "util": 36.1,
         "booked": 106,
-        "total": 145,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (149 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 73.1%, 106/145). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (149 closed)"
       }
     }
   },
@@ -16396,10 +16396,10 @@
         "note": "Session expired — login required (ClubAutomation redirected to login form)"
       },
       "backyard_club": {
-        "util": 66.4,
+        "util": 30.3,
         "booked": 89,
-        "total": 134,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (160 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 66.4%, 89/134). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (160 closed)"
       }
     }
   },
@@ -16583,10 +16583,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 83.5,
+        "util": 32.7,
         "booked": 96,
-        "total": 115,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (179 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 83.5%, 96/115). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (179 closed)"
       }
     }
   },
@@ -16770,10 +16770,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 91.9,
+        "util": 26.9,
         "booked": 79,
-        "total": 86,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (208 closed)."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 91.9%, 79/86). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (208 closed)."
       }
     }
   },
@@ -17331,10 +17331,10 @@
         "note": "Session expired — login required (ClubAutomation login form)"
       },
       "backyard_club": {
-        "util": 88.5,
+        "util": 36.7,
         "booked": 108,
-        "total": 122,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (172 closed); multi-court (colspan) blocks counted per court"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 88.5%, 108/122). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (172 closed); multi-court (colspan) blocks counted per court"
       }
     }
   },
@@ -17518,10 +17518,10 @@
         "note": "Session expired — login required (ClubAutomation login form)."
       },
       "backyard_club": {
-        "util": 47,
+        "util": 32,
         "booked": 94,
-        "total": 200,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (94 closed)."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 47%, 94/200). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (94 closed)."
       }
     }
   },
@@ -17705,10 +17705,10 @@
         "note": "Session expired — login required (ClubAutomation login form)"
       },
       "backyard_club": {
-        "util": 85.2,
+        "util": 23.5,
         "booked": 69,
-        "total": 81,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (213 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 85.2%, 69/81). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (213 closed)"
       }
     }
   },
@@ -17892,10 +17892,10 @@
         "note": "Session expired — login required (ClubAutomation login form shown)"
       },
       "backyard_club": {
-        "util": 55.6,
+        "util": 30.6,
         "booked": 90,
-        "total": 162,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (132 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 55.6%, 90/162). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (132 closed)"
       }
     }
   },
@@ -18079,10 +18079,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 83.8,
+        "util": 29.9,
         "booked": 88,
-        "total": 105,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (189 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 83.8%, 88/105). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (189 closed)"
       }
     }
   },
@@ -18266,10 +18266,10 @@
         "note": "Session expired — login required (ClubAutomation login form shown)"
       },
       "backyard_club": {
-        "util": 77,
+        "util": 22.8,
         "booked": 67,
-        "total": 87,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (207 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 77%, 67/87). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (207 closed)"
       }
     }
   },
@@ -18453,10 +18453,10 @@
         "note": "Session expired — login required (ClubAutomation shows login form)"
       },
       "backyard_club": {
-        "util": 72,
+        "util": 26.2,
         "booked": 77,
-        "total": 107,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (187 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 72%, 77/107). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (187 closed)"
       }
     }
   },
@@ -18640,10 +18640,10 @@
         "note": "Session expired — login required (ClubAutomation shows login form)"
       },
       "backyard_club": {
-        "util": 53.8,
+        "util": 21.4,
         "booked": 63,
-        "total": 117,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (177 closed)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 53.8%, 63/117). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (177 closed)"
       }
     }
   },
@@ -18827,10 +18827,10 @@
         "note": "Session expired — login required (ClubAutomation shows login form)."
       },
       "backyard_club": {
-        "util": 68.2,
+        "util": 35,
         "booked": 103,
-        "total": 151,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (143 closed). Run late (started ~12:02pm ET, scraped ~12:05–12:24pm)."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 68.2%, 103/151). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (143 closed). Run late (started ~12:02pm ET, scraped ~12:05–12:24pm)."
       }
     }
   },
@@ -19201,10 +19201,10 @@
         "note": "Session expired — login required (ClubAutomation login form shown)."
       },
       "backyard_club": {
-        "util": 73.6,
+        "util": 36.1,
         "booked": 106,
-        "total": 144,
-        "note": "21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (150 closed). Booked: hourly 60, open play 24, program 22."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 73.6%, 106/144). Original note: 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (150 closed). Booked: hourly 60, open play 24, program 22."
       }
     }
   },
@@ -19388,10 +19388,10 @@
         "note": "Session expired — login required (ClubAutomation login form shown)."
       },
       "backyard_club": {
-        "util": 89.1,
+        "util": 38.8,
         "booked": 114,
-        "total": 128,
-        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (166 closed). The page legend labels those white slots \"Open\" (bookable); counting them as open, util would be 38.8% (114/294)."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 89.1%, 114/128). Original note: LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable (incl. past hours) slots excluded (166 closed). The page legend labels those white slots \"Open\" (bookable); counting them as open, util would be 38.8% (114/294)."
       }
     }
   },
@@ -19575,10 +19575,10 @@
         "note": "LATE/TRUNCATED: read ~12:02pm ET after re-login, so covers 12:30pm–10pm start times only; the morning is not included. ClubAutomation: 15 courts × 20 half-hour start slots; 109 available 60-min starts. Start-based count reads high; by actual free court time (12:30–11pm) util would be 56.5%."
       },
       "backyard_club": {
-        "util": 75.5,
+        "util": 38.8,
         "booked": 114,
-        "total": 151,
-        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (143 closed). The page legend labels those white slots \"Open\" (bookable); counting them as open, util would be 38.8% (114/294). 37 empty past court-hours stay in the total."
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 75.5%, 114/151). Original note: LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (143 closed). The page legend labels those white slots \"Open\" (bookable); counting them as open, util would be 38.8% (114/294). 37 empty past court-hours stay in the total."
       }
     }
   },
@@ -19762,10 +19762,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 86.6,
+        "util": 61.6,
         "booked": 181,
-        "total": 209,
-        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (85 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 61.6% (181/294)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 86.6%, 181/209). Original note: LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (85 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 61.6% (181/294)"
       }
     }
   },
@@ -19949,10 +19949,10 @@
         "note": "Session expired — login required"
       },
       "backyard_club": {
-        "util": 79.3,
+        "util": 65.3,
         "booked": 192,
-        "total": 242,
-        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (52 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 65.3% (192/294). LATE RUN (~6:50pm ET): 50 past unbooked cells are greyed rather than white, so they count as open here; not directly comparable with morning runs"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 79.3%, 192/242). Original note: LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (52 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 65.3% (192/294). LATE RUN (~6:50pm ET): 50 past unbooked cells are greyed rather than white, so they count as open here; not directly comparable with morning runs"
       }
     }
   },
@@ -20136,10 +20136,10 @@
         "note": "LATE RUN (~12:07pm ET), truncated: 15 courts × 20 half-hour start slots (12:30pm–10:00pm); 63 free 60-min starts. Earlier hours not shown"
       },
       "backyard_club": {
-        "util": 77.9,
+        "util": 45.6,
         "booked": 134,
-        "total": 172,
-        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (122 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 45.6% (134/294). LATE RUN (~11:55am ET): 38 past unbooked cells are greyed rather than white, so they count as open here"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 77.9%, 134/172). Original note: LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (122 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 45.6% (134/294). LATE RUN (~11:55am ET): 38 past unbooked cells are greyed rather than white, so they count as open here"
       }
     }
   },
@@ -20323,10 +20323,10 @@
         "note": "ClubAutomation: 15 courts × 19 half-hour start slots (1pm–10pm starts, 60-min bookings); 39 free. Re-run ~11:35am ET after login was restored; earliest free start is 1pm, so the window is truncated and earlier hours are not counted"
       },
       "backyard_club": {
-        "util": 80.2,
+        "util": 44.2,
         "booked": 130,
-        "total": 162,
-        "note": "LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (132 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 44.2% (130/294)"
+        "total": 294,
+        "note": "RESTATED 2026-12-31: open slots now count as open, util = booked/294 (was 80.2%, 130/162). Original note: LIKELY OVERSTATED. 21 courts (C1-C21) x 14 hrs (8am-10pm); grid via Book Hourly view; closed/unavailable slots excluded (132 closed). The page legend labels those white slots \"Open\"; counting them as open, util would be 44.2% (130/294)"
       }
     }
   },
@@ -20513,7 +20513,7 @@
         "util": 52.4,
         "booked": 154,
         "total": 294,
-        "note": "NEW METHOD from 2026-12-31 (booking page redesigned): 21 courts (C1-C21) x 14 hrs (8am-10pm), read from the public schedule data behind the page; open courts count as open. Not comparable with earlier util, which left out open slots; compare with the \"booked/294\" figure in earlier notes (44.2% on Dec 30). All 21 courts are blocked from 9pm (counted as booked). Added in a re-run at ~11:30am ET; past bookings stay visible"
+        "note": "NEW METHOD from 2026-12-31 (booking page redesigned): 21 courts (C1-C21) x 14 hrs (8am-10pm), read from the public schedule data behind the page; open courts count as open. Scores from 2026-09-24 on were restated to the same basis; Sep 9–23 were not. All 21 courts are taken from 9pm (18 hourly, 3 program). Added in a re-run at ~11:30am ET; past bookings stay visible"
       }
     }
   }
